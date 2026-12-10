@@ -1,6 +1,6 @@
 cask "agentpet" do
-  version "1.17.5"
-  sha256 "9cb203ef9dc2a5df4358bbd0af2224d98951eb398d85856ba2a68f0a028fef8d"
+  version "1.17.6"
+  sha256 "5ea814f545d1779c8629829c78a1d4509ed104b9bc3b91aadd22902d9df94a9c"
 
   url "https://github.com/ntd4996/agentpet/releases/download/v#{version}/AgentPet-#{version}.dmg"
   name "AgentPet"
